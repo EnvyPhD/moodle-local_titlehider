@@ -28,7 +28,6 @@ namespace local_titlehider;
  * Hook callback handler for local_titlehider.
  */
 class hook_callbacks {
-
     /**
      * Fires just before HTTP headers are sent, after set_title() has been called.
      *

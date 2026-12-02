@@ -28,7 +28,6 @@ namespace local_titlehider\privacy;
  * Privacy provider declaring that this plugin stores no personal data.
  */
 class provider implements \core_privacy\local\metadata\null_provider {
-
     /**
      * Returns the reason this plugin stores no personal data.
      *
