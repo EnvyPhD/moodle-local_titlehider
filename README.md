@@ -1,4 +1,4 @@
-# Title Username Hider (`local_titlehider`)
+# Titlehider (`local_titlehider`)
 
 A Moodle local plugin that removes a user's full name from the browser page title on public profile pages, helping protect sensitive user data.
 
