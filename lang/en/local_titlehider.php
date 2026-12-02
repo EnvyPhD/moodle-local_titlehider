@@ -22,7 +22,7 @@
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 
-$string['pluginname'] = 'Title Username Hider';
-$string['privacy:metadata'] = 'The Title Username Hider plugin does not store any personal data.';
+$string['pluginname'] = 'Titlehider';
+$string['privacy:metadata'] = 'The Titlehider plugin does not store any personal data.';
 $string['hideusernameintitle'] = 'Hide a user\'s name from the title bar';
 $string['hideusernameintitle_desc'] = 'When enabled, the user\'s full name is excluded from the browser title on public profile pages. The profile heading and content remain unchanged. Disabled by default. This does not anonymise profiles or remove existing browser history or search engine results.';

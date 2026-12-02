@@ -1,4 +1,4 @@
-# Title Username Hider (`local_titlehider`)
+# Titlehider (`local_titlehider`)
 
 A Moodle local plugin that removes a user's full name from the browser page title on public profile pages, helping protect sensitive user data.
 
@@ -46,7 +46,7 @@ The maintainer reports manual testing on a live Moodle 4.5 site. Moodle 4.4 comp
 
 ## Configuration
 
-Navigate to **Site administration → Local plugins → Title Username Hider** and enable the **"Hide a user's name from the title bar"** checkbox.
+Navigate to **Site administration → Local plugins → Titlehider** and enable the **"Hide a user's name from the title bar"** checkbox.
 
 Save changes, then open a public profile page to check the browser tab title. Clear the checkbox and save to restore Moodle's normal title behaviour.
 
@@ -54,15 +54,23 @@ Save changes, then open a public profile page to check the browser tab title. Cl
 
 To upgrade, replace the plugin files in `local/titlehider` and visit **Site administration → Notifications** to complete the upgrade.
 
-To uninstall, use **Site administration → Plugins → Plugins overview**, locate **Title Username Hider**, and select **Uninstall**. Remove `local/titlehider` from the server when prompted so Moodle does not offer to reinstall it. There are no plugin-owned user records or database tables to preserve.
+To uninstall, use **Site administration → Plugins → Plugins overview**, locate **Titlehider**, and select **Uninstall**. Remove `local/titlehider` from the server when prompted so Moodle does not offer to reinstall it. There are no plugin-owned user records or database tables to preserve.
 
 ## Validation before a stable release
 
 Manual testing on a live Moodle 4.5 site has been reported by the maintainer. The individual checks completed were not recorded. Use a backed-up staging or development site for further validation, particularly installation, upgrade, and uninstall.
 
+Completed automated code checks on 2 December 2026 for commit `44a34c2`:
+
+- PHP 8.3.37 syntax checks: all six PHP files passed.
+- Moodle coding-standard checks using `moodlehq/moodle-cs` 3.9.2: passed with no reported errors or warnings.
+- PHP files use LF line endings, enforced by `.gitattributes`.
+
+These are static code checks, not automated functionality tests. The separate Moodle PHPDoc checker has not been run.
+
 Before marking the release stable:
 
-- Run PHP syntax checks and Moodle's coding-standard and PHPDoc checks.
+- Run the separate Moodle PHPDoc checker in a configured Moodle environment. Rerun syntax and coding-standard checks after further PHP changes.
 - Verify the following manual checks on each Moodle version advertised as supported, including the currently unverified Moodle 4.4.
 - With developer debugging enabled, verify fresh installation, upgrade, saving settings, and uninstall.
 - Enable hiding and confirm a public profile's rendered `<title>` omits the name while its heading remains unchanged. Check your own and another user's profile, including guest access where permitted.
